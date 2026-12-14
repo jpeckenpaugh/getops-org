@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>GetOps.org — Education and academic tools</title>
-  <meta name="description" content="GetOps.org is the education and academic home for labs, curricula, and research on AI systems and operations.">
+  <meta name="description" content="GetOps.org is the education and academic home for labs, datasets, and runnable experiments on AI systems and operations.">
   <meta name="color-scheme" content="light dark">
   <meta name="theme-color" content="#fafaf8" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
@@ -28,30 +28,201 @@
         <p class="eyebrow">Education <span aria-hidden="true">/</span> Academic</p>
         <h1 id="intro-title">Teaching the systems<br>behind AI.</h1>
         <p class="lede">
-          A home for labs, curricula, and research write-ups on model and tool
-          operations. The full collection is in preparation.
+          Labs, datasets, and runnable experiments for understanding how AI
+          systems are trained, evaluated, and operated.
         </p>
       </section>
 
-      <section class="focus" aria-labelledby="focus-title">
-        <h2 id="focus-title">Coming into focus</h2>
-        <ol class="focus-list">
-          <li>
-            <span class="focus-num">01</span>
-            <span class="focus-name">Labs</span>
-            <span class="focus-note">Runnable lessons on training, evaluation, and operations.</span>
-          </li>
-          <li>
-            <span class="focus-num">02</span>
-            <span class="focus-name">Curricula</span>
-            <span class="focus-note">Structured paths from first principles to working systems.</span>
-          </li>
-          <li>
-            <span class="focus-num">03</span>
-            <span class="focus-name">Research</span>
-            <span class="focus-note">Notes, papers, and reproducible experiments.</span>
-          </li>
-        </ol>
+      <section class="projects" aria-labelledby="projects-title">
+        <div class="projects-head">
+          <h2 id="projects-title">Projects</h2>
+          <p>Ten labs, datasets, and experiments.</p>
+        </div>
+
+        <section class="group" aria-labelledby="group-data">
+          <h3 id="group-data">Data &amp; annotation</h3>
+          <ol class="project-list">
+            <li class="project">
+              <span class="project-num" aria-hidden="true">01</span>
+              <div class="project-body">
+                <p class="project-meta">Dataset explorer <span aria-hidden="true">·</span> JavaScript</p>
+                <h4><a href="https://c3pa.livive.net/">C3PA Explorer <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  Explore 400 expert-annotated CCPA/CPRA privacy policies and
+                  121k sentence and fragment units, backed by hash-verified
+                  SQLite snapshots.
+                </p>
+              </div>
+              <div class="project-links">
+                <a class="link-live" href="https://c3pa.livive.net/">Open lab <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/jpeckenpaugh/c3pa-explorer">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+
+            <li class="project">
+              <span class="project-num" aria-hidden="true">02</span>
+              <div class="project-body">
+                <p class="project-meta">Data pipeline <span aria-hidden="true">·</span> Python</p>
+                <h4><a href="https://github.com/jpeckenpaugh/c3pa-sentence-label-parser">C3PA Sentence-Label Parser <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  A reproducible pipeline that turns the C3PA/CCPA corpus into
+                  sentence-level ML datasets with three-tier annotation
+                  alignment and reconciled exports.
+                </p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/jpeckenpaugh/c3pa-sentence-label-parser">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="group" aria-labelledby="group-training">
+          <h3 id="group-training">Training &amp; internals</h3>
+          <ol class="project-list">
+            <li class="project">
+              <span class="project-num" aria-hidden="true">03</span>
+              <div class="project-body">
+                <p class="project-meta">Interactive lab <span aria-hidden="true">·</span> HTML / JavaScript</p>
+                <h4><a href="https://tc.livive.net/">Training vs. Inference <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  Train a sentiment model from 20 reviews, watch it compile to
+                  disk and load into memory, inspect every weight, then run a
+                  real ONNX MLP in the page.
+                </p>
+              </div>
+              <div class="project-links">
+                <a class="link-live" href="https://tc.livive.net/">Open lab <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/jpeckenpaugh/tc-livive-org">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+
+            <li class="project">
+              <span class="project-num" aria-hidden="true">04</span>
+              <div class="project-body">
+                <p class="project-meta">Interactive trainer <span aria-hidden="true">·</span> Rust / WebAssembly</p>
+                <h4><a href="https://trot.livive.net/">TROT <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  A 417-parameter network written from scratch in Rust, trained
+                  live in the browser, and exported as ONNX. Every weight,
+                  gradient, and loss term is visible.
+                </p>
+              </div>
+              <div class="project-links">
+                <a class="link-live" href="https://trot.livive.net/">Open lab <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/jpeckenpaugh/trot-livive-net">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="group" aria-labelledby="group-eval">
+          <h3 id="group-eval">Evaluation &amp; policy</h3>
+          <ol class="project-list">
+            <li class="project">
+              <span class="project-num" aria-hidden="true">05</span>
+              <div class="project-body">
+                <p class="project-meta">Model comparison <span aria-hidden="true">·</span> JavaScript / WASM</p>
+                <h4><a href="https://fourcast.livive.net/">fourcast <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  Compare HOG + SVM, a from-scratch CNN, MobileNetV2 transfer
+                  learning, and a DINOv2 probe on the same image task with live
+                  holdout metrics.
+                </p>
+              </div>
+              <div class="project-links">
+                <a class="link-live" href="https://fourcast.livive.net/">Open lab <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/jpeckenpaugh/fourcast-livive-net">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+
+            <li class="project">
+              <span class="project-num" aria-hidden="true">06</span>
+              <div class="project-body">
+                <p class="project-meta">Classifier lab <span aria-hidden="true">·</span> Rust / WebAssembly</p>
+                <h4><a href="https://ocr.livive.net/">OCR from Scratch <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  Four transparent OCR classifiers — centroid, k-NN,
+                  perceptron, and a hand-written MLP — train live on
+                  MNIST/EMNIST with learning curves and confusion matrices.
+                </p>
+              </div>
+              <div class="project-links">
+                <a class="link-live" href="https://ocr.livive.net/">Open lab <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/jpeckenpaugh/ocr-livive-net">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+
+            <li class="project">
+              <span class="project-num" aria-hidden="true">07</span>
+              <div class="project-body">
+                <p class="project-meta">Policy lab <span aria-hidden="true">·</span> JavaScript</p>
+                <h4><a href="https://lunar.livive.net/">LunarLander Policy Lab <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  Fly solo, co-pilot, or race nine trained ONNX policies through
+                  seeded tournaments while inspecting their live softmax
+                  outputs.
+                </p>
+              </div>
+              <div class="project-links">
+                <a class="link-live" href="https://lunar.livive.net/">Open lab <span aria-hidden="true">↗</span></a>
+                <a href="https://github.com/jpeckenpaugh/rl-livive-net">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="group" aria-labelledby="group-practice">
+          <h3 id="group-practice">Practice &amp; research</h3>
+          <ol class="project-list">
+            <li class="project">
+              <span class="project-num" aria-hidden="true">08</span>
+              <div class="project-body">
+                <p class="project-meta">Lesson series <span aria-hidden="true">·</span> Python / Docker</p>
+                <h4><a href="https://github.com/jpeckenpaugh/docker-sql-lessons">Docker SQL Lessons <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  Build small Dockerized Python applications that demonstrate
+                  containers, volumes, and SQLite-backed persistence.
+                </p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/jpeckenpaugh/docker-sql-lessons">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+
+            <li class="project">
+              <span class="project-num" aria-hidden="true">09</span>
+              <div class="project-body">
+                <p class="project-meta">Research notebook <span aria-hidden="true">·</span> Jupyter</p>
+                <h4><a href="https://github.com/jpeckenpaugh/qsbc">QSBC <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  A Quantized Semantic Bottleneck Classifier that inserts a
+                  human-meaningful proposition layer between input text and
+                  prediction.
+                </p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/jpeckenpaugh/qsbc">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+
+            <li class="project">
+              <span class="project-num" aria-hidden="true">10</span>
+              <div class="project-body">
+                <p class="project-meta">Protocol lesson <span aria-hidden="true">·</span> Python / FastAPI</p>
+                <h4><a href="https://github.com/jpeckenpaugh/fast-ttt">fast-ttt <span aria-hidden="true">↗</span></a></h4>
+                <p>
+                  Play tic-tac-toe over plain-text HTTP with curl or a browser.
+                  A minimal client/server teaching tool with no HTML, JS, or
+                  JSON.
+                </p>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/jpeckenpaugh/fast-ttt">Repository <span aria-hidden="true">↗</span></a>
+              </div>
+            </li>
+          </ol>
+        </section>
       </section>
 
       <section class="pointer" aria-labelledby="pointer-title">

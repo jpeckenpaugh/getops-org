@@ -1,7 +1,7 @@
 # getops-org
 
-Placeholder for [getops.org](https://getops.org/) — education and academic
-tools for AI systems and operations.
+Education and academic directory for [getops.org](https://getops.org/):
+labs, datasets, and runnable experiments on AI systems and operations.
 
 ## Local preview
 
